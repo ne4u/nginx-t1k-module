@@ -1,0 +1,11 @@
+ngx_addon_name=ngx_http_t1k_module
+
+HTTP_MODULES="$HTTP_MODULES ngx_http_t1k_module ngx_http_t1k_filter_module"
+
+NGX_ADDON_SRCS="$NGX_ADDON_SRCS \
+    $ngx_addon_dir/src/ngx_http_t1k_module.c \
+    $ngx_addon_dir/src/ngx_http_t1k_pass.c \
+    $ngx_addon_dir/src/ngx_http_t1k_filter.c"
+
+NGX_ADDON_DEPS="$NGX_ADDON_DEPS \
+    $ngx_addon_dir/src/ngx_http_t1k_module.h"
